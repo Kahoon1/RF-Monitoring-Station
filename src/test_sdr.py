@@ -9,7 +9,7 @@ try:
 	#setup receiver
 	sdr.sample_rate = 2.4e6
 	sdr.center_freq = 100e6
-	sdr.gain = 19.7
+	sdr.gain = 7.7
 	#let reciever settle
 	time.sleep(0.5)
 	#discard initial samples

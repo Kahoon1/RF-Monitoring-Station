@@ -28,3 +28,16 @@ with a Rabserry Pi 5 and RTL-SDR V3.
 -Successfully captured 262,144 IQ samples
 -Implemented receiver settling procedure
 
+### Day 2
+-Implemented 4096 point FFT spectrum analyzer
+-Acheived 585.94 Hz freq bin spacing
+-Reduced near clipping rate to 0.0874%
+-Validated reciever retuning with FM signals
+
+##Measured Spectrum
+
+### 100 MHz Center Freq
+![100 MHz Spectrum](plots/first_spectrum.png)
+
+### 105 MHz Center Freq
+![105 MHz_spectrum ](plots/spectrum_105Mhz.png)
